@@ -1,5 +1,6 @@
 Welcome to the LTLMoPWeb3D wiki!
 
+* [Deploying to Heroku](https://github.com/agilgur5/LTLMoPWeb3D/wiki/Deploying-to-Heroku)
 * [Installation Guide](https://github.com/agilgur5/LTLMoPWeb3D/wiki/Installation-Guide)
 * [Overview](https://github.com/agilgur5/LTLMoPWeb3D/wiki/Overview)
 * [Examples](https://github.com/agilgur5/LTLMoPWeb3D/wiki/Examples)
