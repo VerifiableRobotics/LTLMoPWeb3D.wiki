@@ -3,7 +3,7 @@
 
 ####Helper Functions
 * getRegionsOptions(str)
- * Returns the name of a region
+ * Returns the type of option that the string is
   
 * getCalibrationOptions(str)
  * Returns a dictionary of calibration points
