@@ -2,25 +2,24 @@
  * Takes in a filename (e.g. "spec.spec")
  * Returns True or False depending on whether this filename is allowed or not
 
+* deleteOldFiles()
+ * Deletes all uploaded files older than 5 hours
+
+* createSession()
+ * Creates a session for the current user if one does not already exist
+
+* createRFI()
+ * Creates a region file interface and returns it
+
+* uploadRegions()
+ * **Route:** '/simulator/uploadRegions', '/specEditor/uploadRegions'
+ * **Type:** 'POST'
+ * Returns a list of regions given a .regions file
+
 ### Simulator
 * loadSimulator()
  * **Route:** '/'
  * Renders the simulator template
-
-* simulatorUploadRegion()
- * **Route:** '/simulator/uploadRegions'
- * **Type:** 'POST'
- * Returns a list of regions given a .regions file
-
-* sendVelocityTheta()
- * **Route:** '/simulator/getVelocityTheta'
- * **Type:** 'GET'
- * Sends velocity and theta
-
-* sendSensorList()
- * **Route:** '/simulator/getSensorList'
- * **Type:** 'GET'
- * Send an array of sensor names
 
 ### Spec Editor
 
@@ -57,10 +56,9 @@
  * **Route:** '/specEditor/saveDecomposed'
  * Sends the currently stored decomposed regions to the user
 
-* specEditorUploadRegion()
- * **Route:** '/specEditor/uploadRegions'
- * **Type:** 'POST'
- * Returns a list of regions and the server path given a file
+* saveZip()
+ * **Route:** '/specEditor/saveZip'
+ * Sends the currently stored zip file to the user
 
 * specEditorImportSpec()
  * **Route:** '/specEditor/importSpec'
