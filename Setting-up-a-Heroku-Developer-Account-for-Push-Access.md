@@ -11,7 +11,9 @@ Have the current owner of the LTLMoPWeb3D Heroku app add you as a collaborator.
 2. Once complete, open up a terminal and type `heroku login`. Fill in your Heroku email and password for your developer account following the inline instructions.
 
 ### Step 4: Add the Heroku LTLMoPWeb3D repository as a git remote
-In a terminal, change directories to the directory which contains your local LTLMoPWeb3D clone. From there, type `heroku git:remote -a ltlmop` to create a git remote called `heroku`.
+In a terminal, change directories to the directory which contains your local LTLMoPWeb3D clone. From there, type `heroku git:remote -a ltlmop` to create a git remote called `heroku`. 
+<br />
+<b>Note: </b>If this is a fork of the server, please use the name of your Heroku app instead of `ltlmop`.
 
 ### Step 5: Push to Heroku!
 When you're ready to push code to Heroku from your local clone, open up a terminal in it's directory and simply type `git push heroku master` and watch the deployment script run.
