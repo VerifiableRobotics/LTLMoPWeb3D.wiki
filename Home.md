@@ -1,7 +1,7 @@
 Welcome to the LTLMoPWeb3D wiki!
 
 * [Development](../#table-of-contents)
-* [Deployment](../deploy/)
+* [Deployment](../tree/master/deploy/)
 * [Overview](Overview)
 * [Examples](Examples)
 * [Tutorial](Tutorial)
