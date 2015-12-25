@@ -1,1 +1,1 @@
-Examples for LTLMoPWeb3D are the same as the ones for LTLMoP. Please navigate to the LTLMoP directory within LTLMoPWeb3D to find them and see the descriptions at [LTLMoP's examples page](../../wiki/Examples).
+Examples for LTLMoPWeb3D are the same as the ones for LTLMoP. Please navigate to the LTLMoP directory within LTLMoPWeb3D to find them and see the descriptions at [LTLMoP's examples page](../../LTLMoP/wiki/Examples).
