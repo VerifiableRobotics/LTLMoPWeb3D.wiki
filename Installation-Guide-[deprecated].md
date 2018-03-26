@@ -1,3 +1,7 @@
+This wiki doc is now deprecated. Please see https://github.com/VerifiableRobotics/LTLMoPWeb3D#installation instead.
+
+<hr />
+
 LTLMoPWeb3D is meant to run on Cornell ASL's servers and to be used by anyone without installation through a browser. That being said, it is entirely possible, if one would so want to, for one to install LTLMoPWeb3D on their own local machine or server and run it from there. This guide details that process.
 
 
