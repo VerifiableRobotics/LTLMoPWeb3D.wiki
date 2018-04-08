@@ -1,6 +1,6 @@
-* allowed_file(filename)
-  * Takes in a filename (e.g. "spec.spec")
-  * Returns True or False depending on whether this filename is allowed or not
+**NOTE: This is out-of-date**
+
+<hr/>
 
 * deleteOldFiles()
   * Deletes all uploaded files older than 5 hours
@@ -8,12 +8,7 @@
 * createSession()
   * Creates a session for the current user if one does not already exist
 
-* createRFI()
-  * Creates a region file interface and returns it
-
 * uploadRegions()
-  * **Route:** '/simulator/uploadRegions', '/specEditor/uploadRegions'
-  * **Type:** 'POST'
   * Returns a list of regions given a .regions file
 
 ### Simulator
@@ -27,18 +22,13 @@
   * **Route:** '/specEditor'
   * Renders the spec editor template
 
-* createSpec(dict)
-  * Creates a spec file from request.args dict
+* compileSpec()
+  * **Route:** '/specEditor/compileSpec'
+  * Compiles the project via the passed in spec file and regions file and returns compiler log
 
 * saveSpec()
   * **Route:** '/specEditor/saveSpec'
-  * **Type:** 'GET', 'POST'
   * Sends the currently stored spec to the user
-
-* compileSpec()
-  * **Route:** '/specEditor/compileSpec'
-  * **Type:** 'GET'
-  * Compiles the currently stored project and returns compiler log
 
 * saveAut()
   * **Route:** '/specEditor/saveAut'
@@ -59,11 +49,6 @@
 * saveZip()
   * **Route:** '/specEditor/saveZip'
   * Sends the currently stored zip file to the user
-
-* specEditorImportSpec()
-  * **Route:** '/specEditor/importSpec'
-  * **Type:** 'POST'
-  * Returns data that specifies what to place into the spec editor
 
 ### Region Editor
 * loadRegionEditor()
