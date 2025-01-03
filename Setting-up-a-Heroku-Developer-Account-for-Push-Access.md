@@ -19,7 +19,8 @@ In a terminal, change directories to the directory which contains your local LTL
 When you're ready to push code to Heroku from your local clone, open up a terminal in it's directory and simply type `git push heroku master` and watch the deployment script run.
 
 <hr />
+
 Still need help? <br /> 
-Check out [this article](https://devcenter.heroku.com/articles/git) for more information about setting up Heroku and git. <br />
+Check out [this article](https://devcenter.heroku.com/articles/git) for more information about setting up Heroku and Git. <br />
 Or [this article](https://devcenter.heroku.com/articles/logging) for seeing the server logs for the Heroku server (`heroku logs`). <br />
 Or [this wiki page](https://github.com/agilgur5/LTLMoPWeb3D/wiki/Deploying-to-Heroku) if you're actually seeking to do an initial deployment to a new Heroku server.
